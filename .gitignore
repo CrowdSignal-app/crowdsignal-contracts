@@ -1,6 +1,7 @@
 # Rust
 /target
 **/target
+**/test_snapshots
 
 # Env / secrets
 .env
