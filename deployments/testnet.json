@@ -1,0 +1,45 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "rpcUrl": "https://soroban-testnet.stellar.org",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "contractId": "CDP5TLT7KDQX74OM2KFPR2DLCP3QK2ASPK6O4P4GZISPGTAOM27YYFF5",
+  "contractAlias": "crowdsignal-escrow-testnet",
+  "nativeTokenSacId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "wasmFile": "target/wasm32v1-none/release/crowdsignal_escrow.wasm",
+  "wasmSha256": "d3b9d8cb9446e3fa0e30ab88af7f2dd2bf57c7af7138e176a025f9ccf68ce654",
+  "sdkVersion": "30.1.0",
+  "stellarCliVersion": "30.1.0",
+  "deployer": {
+    "identity": "crowdsignal-testnet-deployer",
+    "publicKey": "GARY2XCYEQRZ3G62KJCULUHIANMGV6L7NSGCFZYG7IJ47VE6P2CDCHGC"
+  },
+  "testWallets": {
+    "requester": {
+      "identity": "crowdsignal-testnet-requester",
+      "publicKey": "GCDCWX4P2N7NREXVQEKJIOD4WXMF26TAWSEU6LWW6TBEZMCA262FD5TI"
+    },
+    "contributor": {
+      "identity": "crowdsignal-testnet-contributor",
+      "publicKey": "GC24R6WUNIFBLTOWPGCDVE467BW2FIU6JW2QGBXUNYCUMK47EQER2WMI"
+    }
+  },
+  "deployTxHash": "09f4ec23c1cae2f315faae553c32d9d1d5153e75c30f87f10bfb3ee6d6bf35fc",
+  "deployLedger": 6500732,
+  "deployedAtUtc": "2026-12-29T06:55:21Z",
+  "initializeTxHash": "d9a1c98da3370b51a19b0d869da6bc15f429dc7a423ca2a7a3a10ee16f4fbb29",
+  "initializeLedger": 6500750,
+  "initializedAtUtc": "2026-12-29T06:56:51Z",
+  "initialEscrowBalanceStroops": "0",
+  "auditStatus": "UNAUDITED TESTNET deployment — Milestone 7 verification only",
+  "explorer": {
+    "contract": "https://stellar.expert/explorer/testnet/contract/CDP5TLT7KDQX74OM2KFPR2DLCP3QK2ASPK6O4P4GZISPGTAOM27YYFF5",
+    "deployTx": "https://stellar.expert/explorer/testnet/tx/09f4ec23c1cae2f315faae553c32d9d1d5153e75c30f87f10bfb3ee6d6bf35fc",
+    "initializeTx": "https://stellar.expert/explorer/testnet/tx/d9a1c98da3370b51a19b0d869da6bc15f429dc7a423ca2a7a3a10ee16f4fbb29"
+  },
+  "verification": {
+    "doubleInitializeError": "HostError: Error(Contract, #1)",
+    "doubleInitializeRejectedCode1": true,
+    "emptyGetRequestResult": "None (null)"
+  }
+}

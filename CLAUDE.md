@@ -22,4 +22,6 @@ Soroban escrow contract `contracts/crowdsignal-escrow`:
 
 - Milestone 2: crate scaffold (committed `8e245b4`).
 - Milestone 3: escrow implementation + 20 unit tests (this milestone).
-- Milestone 7: Testnet deploy + initialize (not done).
+- Milestone 7: Testnet deploy + initialize done (`deployments/testnet.json`,
+  contract `CDP5TLT7KDQX74OM2KFPR2DLCP3QK2ASPK6O4P4GZISPGTAOM27YYFF5`, native
+  XLM SAC `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`).

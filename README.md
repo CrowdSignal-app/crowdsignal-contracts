@@ -3,9 +3,15 @@
 Soroban escrow contract for **CrowdSignal**, built with Rust + the
 Soroban SDK, targeting Stellar Testnet.
 
-> **Status:** Milestone 3 complete — escrow contract and 20 unit tests
-> implemented. Testnet deployment is Milestone 7; no contract ID is deployed
-> yet.
+> **Status:** Milestone 3 escrow contract (20 unit tests) deployed and
+> initialized on Stellar Testnet in Milestone 7.
+>
+> - Contract ID: `CDP5TLT7KDQX74OM2KFPR2DLCP3QK2ASPK6O4P4GZISPGTAOM27YYFF5`
+> - Token: native XLM SAC `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`
+> - Manifest: `deployments/testnet.json` (hashes, ledgers, deployer, verification)
+> - Explorer: https://stellar.expert/explorer/testnet/contract/CDP5TLT7KDQX74OM2KFPR2DLCP3QK2ASPK6O4P4GZISPGTAOM27YYFF5
+>
+> **Unaudited Testnet deployment — not production-ready.**
 
 ## Prerequisites
 
